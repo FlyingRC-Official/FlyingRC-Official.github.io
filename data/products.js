@@ -1758,6 +1758,7 @@ const PUBLIC_REFERENCE_FILES = {
     download("assets/downloads/firmware/h7wlite-v2/AP463_FlyingRC_H7WliteV2_arduplane_with_bl.hex", "ArduPlane 4.6.3 firmware with bootloader", "ArduPlane 4.6.3 带 Bootloader 固件"),
     download("assets/downloads/firmware/h7wlite-v2/AP463_FlyingRC_H7WliteV2_ardurover_with_bl.hex", "ArduRover 4.6.3 firmware with bootloader", "ArduRover 4.6.3 带 Bootloader 固件"),
     download("assets/downloads/firmware/h7wlite-v2/inav_9.1.0_FLYINGRCH7WLITEV2.hex", "INAV 9.1.0 firmware", "INAV 9.1.0 固件"),
+    download("assets/downloads/firmware/h7wlite-v2/betaflight_2026.12.1_STM32H743_FLYINGRCH7WLITEV2_BMI270.hex", "Betaflight 2026.12.1 BMI270 firmware", "Betaflight 2026.12.1 BMI270 固件"),
     download("assets/downloads/firmware/h7wlite-v2/betaflight_2026.6.2_STM32H743_FLYINGRCH7WLITEV2_BMI270.hex", "Betaflight 2026.6.2 BMI270 firmware", "Betaflight 2026.6.2 BMI270 固件"),
     download("assets/downloads/firmware/h7wlite-v2/betaflight_2026.6.1_STM32H743_FLYINGRCH7WLITEV2_BMI270.hex", "Betaflight 2026.6.1 BMI270 firmware", "Betaflight 2026.6.1 BMI270 固件"),
     download("assets/downloads/firmware/h7wlite-v2/betaflight_2025.12.5_STM32H743_FLYINGRCH7WLITEV2_BMI270.hex", "Betaflight 2025.12.5 BMI270 firmware", "Betaflight 2025.12.5 BMI270 固件"),
@@ -1790,6 +1791,7 @@ const PUBLIC_REFERENCE_FILES = {
     download("assets/downloads/firmware/f4wing-mini-mk1/inav_9.0.1_FLYINGRCF4WINGMINI.hex", "INAV 9.0.1 firmware", "INAV 9.0.1 固件"),
     download("assets/downloads/firmware/f4wing-mini-mk1/AP463_FlyingRCF4WingMini_arduplane_with_bl.hex", "ArduPlane 4.6.3 firmware with bootloader", "ArduPlane 4.6.3 带 Bootloader 固件"),
     download("assets/downloads/firmware/f4wing-mini-mk1/AP463_FlyingRCF4WingMini_arducopter_with_bl.hex", "ArduCopter 4.6.3 firmware with bootloader", "ArduCopter 4.6.3 带 Bootloader 固件"),
+    download("assets/downloads/firmware/f4wing-mini-mk1/betaflight_2026.12.1_STM32F405_FLYINGRCF4WINGMINI.hex", "Betaflight 2026.12.1 firmware", "Betaflight 2026.12.1 固件"),
     download("assets/downloads/firmware/f4wing-mini-mk1/betaflight_2026.6.2_STM32F405_FLYINGRCF4WINGMINI.hex", "Betaflight 2026.6.2 firmware", "Betaflight 2026.6.2 固件"),
     download("assets/downloads/firmware/f4wing-mini-mk1/betaflight_2026.6.1_STM32F405_FLYINGRCF4WINGMINI.hex", "Betaflight 2026.6.1 firmware", "Betaflight 2026.6.1 固件"),
     download("assets/downloads/firmware/f4wing-mini-mk1/betaflight_2025.12.5_STM32F405_FLYINGRCF4WINGMINI.hex", "Betaflight 2025.12.5 firmware", "Betaflight 2025.12.5 固件"),
@@ -1823,6 +1825,7 @@ const PUBLIC_REFERENCE_FILES = {
     download("assets/downloads/firmware/f4wse-pro/AP457_FlyingRC_F4WSE_Pro_arduplane_with_bl.hex", "ArduPlane 4.5.7 firmware with bootloader", "ArduPlane 4.5.7 带 Bootloader 固件"),
     download("assets/downloads/firmware/f4wse-pro/AP463_FlyingRC_F4WSE_Pro_ardurover_with_bl.hex", "ArduRover 4.6.3 firmware with bootloader", "ArduRover 4.6.3 带 Bootloader 固件"),
     download("assets/downloads/firmware/f4wse-pro/inav_9.0.1_FLYINGRCF4WSEPRO.hex", "INAV 9.0.1 firmware", "INAV 9.0.1 固件"),
+    download("assets/downloads/firmware/f4wse-pro/betaflight_2026.12.1_STM32F405_FLYINGRCF4WSEPRO.hex", "Betaflight 2026.12.1 firmware", "Betaflight 2026.12.1 固件"),
     download("assets/downloads/firmware/f4wse-pro/betaflight_2026.6.2_STM32F405_FLYINGRCF4WSEPRO.hex", "Betaflight 2026.6.2 firmware", "Betaflight 2026.6.2 固件"),
     download("assets/downloads/firmware/f4wse-pro/betaflight_2026.6.1_STM32F405_FLYINGRCF4WSEPRO.hex", "Betaflight 2026.6.1 firmware", "Betaflight 2026.6.1 固件"),
     download("assets/downloads/firmware/f4wse-pro/betaflight_2025.12.5_STM32F405_FLYINGRCF4WSEPRO.hex", "Betaflight 2025.12.5 firmware", "Betaflight 2025.12.5 固件"),
@@ -1874,6 +1877,7 @@ const PUBLIC_REFERENCE_FILES = {
     download("assets/downloads/firmware/h7d-pro/AP470-FlrcH7DPro-ardurover_with_bl.hex", "ArduRover 4.7.0 firmware with bootloader", "ArduRover 4.7.0 带 Bootloader 固件"),
     download("assets/downloads/firmware/h7d-pro/AP470-FlrcH7DPro-ardusub_with_bl.hex", "ArduSub 4.7.0 firmware with bootloader", "ArduSub 4.7.0 带 Bootloader 固件"),
     download("assets/downloads/firmware/h7d-pro/inav_9.1.0_FLYINGRCH7DPRO.hex", "INAV 9.1.0 firmware", "INAV 9.1.0 固件"),
+    download("assets/downloads/firmware/h7d-pro/betaflight_2026.12.1_STM32H743_FLRCH7DPRO_DUAL-ICM.hex", "Betaflight 2026.12.1 DUAL-ICM firmware", "Betaflight 2026.12.1 DUAL-ICM 固件"),
     download("assets/downloads/firmware/h7d-pro/betaflight_2026.6.2_STM32H743_FLRCH7DPRO_DUAL-ICM.hex", "Betaflight 2026.6.2 DUAL-ICM firmware", "Betaflight 2026.6.2 DUAL-ICM 固件"),
     download("assets/downloads/firmware/h7d-pro/betaflight_2026.6.1_STM32H743_FLRCH7DPRO_DUAL-ICM.hex", "Betaflight 2026.6.1 DUAL-ICM firmware", "Betaflight 2026.6.1 DUAL-ICM 固件"),
     download("assets/downloads/firmware/h7d-pro/betaflight_2025.12.5_STM32H743_FLRCH7DPRO_DUAL-ICM.hex", "Betaflight 2025.12.5 DUAL-ICM firmware", "Betaflight 2025.12.5 DUAL-ICM 固件"),
@@ -2770,8 +2774,19 @@ const FIRMWARE_DOWNLOAD_METADATA = {
     compatibilityEn: "Betaflight 2025.12.5 BMI270-only firmware for FLYINGRCH7WLITEV2_BMI270.",
     compatibilityZh: "适用于 FLYINGRCH7WLITEV2_BMI270 的 Betaflight 2025.12.5 BMI270 专用固件。"
   }),
+  "assets/downloads/firmware/h7wlite-v2/betaflight_2026.12.1_STM32H743_FLYINGRCH7WLITEV2_BMI270.hex": firmwareMeta({
+    family: "betaflight", version: "2026.12.1", channel: "stable", role: "latest-stable", target: "STM32H743 / FLYINGRCH7WLITEV2_BMI270",
+    boardRevisionEn: "H7Wlite V2 dual BMI270 / SPA06-003 / QMC5883P revision; ICM42688P and ICM42605 alternatives are retained.",
+    boardRevisionZh: "H7Wlite V2 双 BMI270 / SPA06-003 / QMC5883P 版本；保留 ICM42688P 与 ICM42605 替代器件支持。",
+    checksum: "16f7b26e4c6bc78a1ead74477da6fa115fb7fc87695b43545754c2cb69352783",
+    compatibilityEn: "Betaflight 2026.12.1 firmware for FLYINGRCH7WLITEV2_BMI270, built with dual BMI270 and alternative ICM42688P / ICM42605 sensor support.",
+    compatibilityZh: "适用于 FLYINGRCH7WLITEV2_BMI270 的 Betaflight 2026.12.1 固件，支持双 BMI270，并保留 ICM42688P / ICM42605 替代器件。"
+  }),
   "assets/downloads/firmware/h7wlite-v2/betaflight_2026.6.2_STM32H743_FLYINGRCH7WLITEV2_BMI270.hex": firmwareMeta({
-    family: "betaflight", version: "2026.6.2", channel: "stable", role: "latest-stable", target: "STM32H743 / FLYINGRCH7WLITEV2_BMI270",
+    family: "betaflight", version: "2026.6.2", channel: "stable", role: "archive",
+    archiveNoteEn: "Archived formal release; use Betaflight 2026.12.1 as the recommended stable release.",
+    archiveNoteZh: "历史正式版本；推荐使用 Betaflight 2026.12.1 稳定版。",
+    target: "STM32H743 / FLYINGRCH7WLITEV2_BMI270",
     boardRevisionEn: "H7Wlite V2 dual BMI270 / SPA06-003 / QMC5883P revision; ICM42688P and ICM42605 alternatives are retained.",
     boardRevisionZh: "H7Wlite V2 双 BMI270 / SPA06-003 / QMC5883P 版本；保留 ICM42688P 与 ICM42605 替代器件支持。",
     checksum: "aaf7b9ec096a97e4b4fb30bc48725fc91c02f420cce06e45126d2fe7cc51b0a0",
@@ -2895,8 +2910,19 @@ const FIRMWARE_DOWNLOAD_METADATA = {
     compatibilityEn: "Betaflight 2025.12.5 firmware for the FLYINGRCF4WINGMINI target.",
     compatibilityZh: "适用于 FLYINGRCF4WINGMINI 目标的 Betaflight 2025.12.5 固件。"
   }),
+  "assets/downloads/firmware/f4wing-mini-mk1/betaflight_2026.12.1_STM32F405_FLYINGRCF4WINGMINI.hex": firmwareMeta({
+    family: "betaflight", version: "2026.12.1", channel: "stable", role: "latest-stable", target: "STM32F405 / FLYINGRCF4WINGMINI",
+    boardRevisionEn: "F4Wing Mini MK1; verify IMU and barometer revision before flashing.",
+    boardRevisionZh: "F4Wing Mini MK1；刷写前请核对 IMU 和气压计版本。",
+    checksum: "23ad67af8578455b0f8c7bd816527f55c1aa31435fb91e0d1e9985bb360cf5ef",
+    compatibilityEn: "Betaflight 2026.12.1 firmware for the FLYINGRCF4WINGMINI target.",
+    compatibilityZh: "适用于 FLYINGRCF4WINGMINI 目标的 Betaflight 2026.12.1 固件。"
+  }),
   "assets/downloads/firmware/f4wing-mini-mk1/betaflight_2026.6.2_STM32F405_FLYINGRCF4WINGMINI.hex": firmwareMeta({
-    family: "betaflight", version: "2026.6.2", channel: "stable", role: "latest-stable", target: "STM32F405 / FLYINGRCF4WINGMINI",
+    family: "betaflight", version: "2026.6.2", channel: "stable", role: "archive",
+    archiveNoteEn: "Archived formal release; use Betaflight 2026.12.1 as the recommended stable release.",
+    archiveNoteZh: "历史正式版本；推荐使用 Betaflight 2026.12.1 稳定版。",
+    target: "STM32F405 / FLYINGRCF4WINGMINI",
     boardRevisionEn: "F4Wing Mini MK1; verify IMU and barometer revision before flashing.",
     boardRevisionZh: "F4Wing Mini MK1；刷写前请核对 IMU 和气压计版本。",
     checksum: "4369288287f3be7884bf38d4819a65403fcc8dc0f86bf174963f98ee00873225",
@@ -3054,8 +3080,19 @@ const FIRMWARE_DOWNLOAD_METADATA = {
     compatibilityEn: "Betaflight 2025.12.5 firmware for the FLYINGRCF4WSEPRO target.",
     compatibilityZh: "适用于 FLYINGRCF4WSEPRO 目标的 Betaflight 2025.12.5 固件。"
   }),
+  "assets/downloads/firmware/f4wse-pro/betaflight_2026.12.1_STM32F405_FLYINGRCF4WSEPRO.hex": firmwareMeta({
+    family: "betaflight", version: "2026.12.1", channel: "stable", role: "latest-stable", target: "STM32F405 / FLYINGRCF4WSEPRO",
+    boardRevisionEn: "F4WSE Pro; verify BMI270 or ICM42688P hardware revision before flashing.",
+    boardRevisionZh: "F4WSE Pro；刷写前请核对 BMI270 或 ICM42688P 硬件版本。",
+    checksum: "a09ccd323e6ef570cf3796849f2efac11f58534022a476c066230e02c9965135",
+    compatibilityEn: "Betaflight 2026.12.1 firmware for the FLYINGRCF4WSEPRO target.",
+    compatibilityZh: "适用于 FLYINGRCF4WSEPRO 目标的 Betaflight 2026.12.1 固件。"
+  }),
   "assets/downloads/firmware/f4wse-pro/betaflight_2026.6.2_STM32F405_FLYINGRCF4WSEPRO.hex": firmwareMeta({
-    family: "betaflight", version: "2026.6.2", channel: "stable", role: "latest-stable", target: "STM32F405 / FLYINGRCF4WSEPRO",
+    family: "betaflight", version: "2026.6.2", channel: "stable", role: "archive",
+    archiveNoteEn: "Archived formal release; use Betaflight 2026.12.1 as the recommended stable release.",
+    archiveNoteZh: "历史正式版本；推荐使用 Betaflight 2026.12.1 稳定版。",
+    target: "STM32F405 / FLYINGRCF4WSEPRO",
     boardRevisionEn: "F4WSE Pro; verify BMI270 or ICM42688P hardware revision before flashing.",
     boardRevisionZh: "F4WSE Pro；刷写前请核对 BMI270 或 ICM42688P 硬件版本。",
     checksum: "665a509a13be573423937b97cca4379cba8dcad40d9a8fe1e41253783e8f2f6a",
@@ -3164,8 +3201,19 @@ const FIRMWARE_DOWNLOAD_METADATA = {
     compatibilityEn: "Betaflight 2025.12.5 DUAL-ICM firmware for the FLRCH7DPRO target.",
     compatibilityZh: "适用于 FLRCH7DPRO 目标的 Betaflight 2025.12.5 DUAL-ICM 固件。"
   }),
+  "assets/downloads/firmware/h7d-pro/betaflight_2026.12.1_STM32H743_FLRCH7DPRO_DUAL-ICM.hex": firmwareMeta({
+    family: "betaflight", version: "2026.12.1", channel: "stable", role: "latest-stable", variantEn: "DUAL-ICM", variantZh: "DUAL-ICM", target: "STM32H743 / FLRCH7DPRO_DUAL-ICM",
+    boardRevisionEn: "H7D Pro dual ICM42688 hardware; verify sensor revision before flashing.",
+    boardRevisionZh: "H7D Pro 双 ICM42688 硬件；刷写前请核对传感器版本。",
+    checksum: "53ec9ba878c72759eb7e8be312166636d0d3dab29c92303834e6947f814dc3cb",
+    compatibilityEn: "Betaflight 2026.12.1 DUAL-ICM firmware for the FLRCH7DPRO target.",
+    compatibilityZh: "适用于 FLRCH7DPRO 的 Betaflight 2026.12.1 DUAL-ICM 固件。"
+  }),
   "assets/downloads/firmware/h7d-pro/betaflight_2026.6.2_STM32H743_FLRCH7DPRO_DUAL-ICM.hex": firmwareMeta({
-    family: "betaflight", version: "2026.6.2", channel: "stable", role: "latest-stable", variantEn: "DUAL-ICM", variantZh: "DUAL-ICM", target: "STM32H743 / FLRCH7DPRO_DUAL-ICM",
+    family: "betaflight", version: "2026.6.2", channel: "stable", role: "archive", variantEn: "DUAL-ICM", variantZh: "DUAL-ICM",
+    archiveNoteEn: "Archived formal release; use Betaflight 2026.12.1 as the recommended stable release.",
+    archiveNoteZh: "历史正式版本；推荐使用 Betaflight 2026.12.1 稳定版。",
+    target: "STM32H743 / FLRCH7DPRO_DUAL-ICM",
     boardRevisionEn: "H7D Pro dual ICM42688 hardware; verify sensor revision before flashing.",
     boardRevisionZh: "H7D Pro 双 ICM42688 硬件；刷写前请核对传感器版本。",
     checksum: "4f05efa52b5bc98bb502369732d664b00b4d54e28b1cc6c180204dcee236af1c",
