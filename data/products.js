@@ -1771,6 +1771,7 @@ const PUBLIC_REFERENCE_FILES = {
     download("https://github.com/FlyingRC-Official/ardupilot/tree/feature/add_flyingrc_targets", "ArduPilot F4Wing Mini target branch", "ArduPilot F4Wing Mini 目标分支"),
     download("https://github.com/FlyingRC-Official/inav/tree/FLYINGRCF4WINGMINI", "INAV F4Wing Mini target branch", "INAV F4Wing Mini 目标分支"),
     download("assets/downloads/firmware/f4wing-mini-mk1/AP473_FlyingRCF4WingMini_arducopter_with_bl.hex", "ArduCopter 4.7.3 firmware with bootloader", "ArduCopter 4.7.3 带 Bootloader 固件"),
+    download("assets/downloads/firmware/f4wing-mini-mk1/AP473_FlyingRCF4WingMini_arducopter-heli_with_bl.hex", "ArduCopter Heli 4.7.3 firmware with bootloader", "ArduCopter Heli 4.7.3 带 Bootloader 固件"),
     download("assets/downloads/firmware/f4wing-mini-mk1/AP472_FlyingRCF4WingMini_arducopter_with_bl.hex", "ArduCopter 4.7.2 firmware with bootloader", "ArduCopter 4.7.2 带 Bootloader 固件"),
     download("assets/downloads/firmware/f4wing-mini-mk1/AP473_FlyingRCF4WingMini_arduplane_with_bl.hex", "ArduPlane 4.7.3 firmware with bootloader", "ArduPlane 4.7.3 带 Bootloader 固件"),
     download("assets/downloads/firmware/f4wing-mini-mk1/AP472_FlyingRCF4WingMini_arduplane_with_bl.hex", "ArduPlane 4.7.2 firmware with bootloader", "ArduPlane 4.7.2 带 Bootloader 固件"),
@@ -2016,6 +2017,15 @@ const FIRMWARE_DOWNLOAD_METADATA = {
     checksum: "18497579e4b1a07f2fd699f2ebb9158f012e8c8227db697ab9af70356a5453fd",
     compatibilityEn: "ArduCopter 4.7.3 firmware with bootloader for the FlyingRCF4WingMini target.",
     compatibilityZh: "适用于 FlyingRCF4WingMini 目标的 ArduCopter 4.7.3 带 Bootloader 固件。"
+  }),
+  "assets/downloads/firmware/f4wing-mini-mk1/AP473_FlyingRCF4WingMini_arducopter-heli_with_bl.hex": firmwareMeta({
+    family: "ardupilot", version: "4.7.3", channel: "stable", role: "latest-stable",
+    variantEn: "ArduCopter Heli", variantZh: "ArduCopter Heli", target: "FlyingRCF4WingMini / ArduCopter Heli",
+    boardRevisionEn: "F4Wing Mini MK1; verify IMU and barometer revision before flashing.",
+    boardRevisionZh: "F4Wing Mini MK1；刷写前请核对 IMU 和气压计版本。",
+    checksum: "701a69baeff0a6891cd89a88af9e8092d966fbe460ebcd5dfe885d71980c09af",
+    compatibilityEn: "Traditional helicopter firmware with bootloader for the FlyingRCF4WingMini target.",
+    compatibilityZh: "适用于 FlyingRCF4WingMini 目标的传统直升机带 Bootloader 固件。"
   }),
   "assets/downloads/firmware/f4wing-mini-mk1/AP472_FlyingRCF4WingMini_arducopter_with_bl.hex": firmwareMeta({
     family: "ardupilot", version: "4.7.2", channel: "stable", role: "archive",
